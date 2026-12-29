@@ -1,0 +1,6 @@
+{
+  "name": "Quarters — Multi-Agent Office Simulator",
+  "description": "Local Ollama-powered multi-agent office, business, and apartment simulation with isolated virtual workspaces, git-backed file history, email attachments, die-roll turn scheduling, and custom offline tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

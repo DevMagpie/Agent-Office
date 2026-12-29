@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "header_bytes": 4,
+  "fields": ["device_id", "temp_c_x10", "humidity_pct", "battery_mv", "watchdog_resets"],
+  "checksum": "CRC-16-CCITT",
+  "max_payload_bytes": 48
+}
